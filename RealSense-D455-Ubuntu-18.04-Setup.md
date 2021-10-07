@@ -1,10 +1,15 @@
-## steps 
+## SDK setup steps 
 
 - Intel RealSense SDK Installation
    * before `./scripts/patch-realsense-ubuntu-lts.sh`, need to disable secure boost in BIOS
    * need to change `cmake / -DBUILD_EXAMPLES=true` to `cmake -DBUILD_EXAMPLES=true ..`
 - ROS Wrapper for Intel RealSense Devices Installation
 - Testing the installed Software
+
+## object detection setup 
+
+- use [this repo](https://github.com/leggedrobotics/darknet_ros)
+- need to UNDO the change of this [pull request](https://github.com/leggedrobotics/darknet_ros/pull/321), ie need to use `cam_image = cv_bridge::toCvCopy(msg, sensor_msgs::image_encodings::BGR8);`
 
 ## references 
 
