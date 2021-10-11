@@ -11,6 +11,7 @@
 - use [this repo](https://github.com/leggedrobotics/darknet_ros)
 - need to UNDO the change of this [pull request](https://github.com/leggedrobotics/darknet_ros/pull/321), ie need to use `cam_image = cv_bridge::toCvCopy(msg, sensor_msgs::image_encodings::BGR8);`
 - also need to change the published bounding box timestamp from `ros::Time::now()` to image timestamp, follow [this repo](https://github.com/shanmo/darknet-ros-wecacuee-yolov4/blob/main/darknet_ros/src/YoloObjectDetector.cpp)
+- in ros wrapper, run `roslaunch sort_ros sort_ros_test_d455.launch` to obtain the rosbag with object detections 
 
 ## references 
 
